@@ -4,7 +4,7 @@ Manai is a private engineering build focused on automating manga, manhwa, and we
 
 > Source code is private. This repository acts as a public technical showcase of the project architecture and engineering direction.
 
-![Manai Showcase](./assets/manai-cover.png)
+![Manai Showcase](./manai-cover.png)
 
 ## Engineering Scope
 
