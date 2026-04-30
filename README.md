@@ -1,4 +1,4 @@
-# Manai — Proprietary AI Localization Suite
+# Manai - Proprietary AI Localization Suite
 
 Manai is a private engineering build focused on automating manga, manhwa, and webtoon localization workflows using AI-assisted image processing, OCR, translation, inpainting, and typesetting.
 
